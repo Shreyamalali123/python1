@@ -8,8 +8,8 @@
 # print("simple interest is:",si)
  
 # prgm3 
-a=10
-b=20
-c=30
-avg=(a+b+c)/3
-print("average is:",avg)
+# a=10
+# b=20
+# c=30
+# avg=(a+b+c)/3
+# print("average is:",avg)
