@@ -25,7 +25,7 @@ pant=int(input("Enter pant price:"))
 if shirt>1000 and pant>2000:
     discount=(shirt+pant)*0.2
     final_amount=(shirt+pant)-discount
-    print("Discount applied:",discount)
+    print("Discount applied and vounchers applied",discount)
     print("Final amount to pay:",final_amount)
 else:
     print("No discount applied")
