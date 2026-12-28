@@ -1,3 +1,4 @@
+# tax amount
 # total_amount=int(input("Enter total_amount:"))
 # if total_amount>1000:
 #     tax_amount=total_amount*0.18
