@@ -10,11 +10,23 @@
 #     print("total_amount:",total_amount)
 
 # bike ralley
-Himalaya=int(input("Enter speed"))
-mud=int(input("Enter speed"))
-Highway=int(input("Enter speed"))
-Avg=(Himalaya+mud+Highway)/3
-if Avg>60:
-    print("Eligible for bike ralley:")
+# Himalaya=int(input("Enter speed"))
+# mud=int(input("Enter speed"))
+# Highway=int(input("Enter speed"))
+# Avg=(Himalaya+mud+Highway)/3
+# if Avg>60:
+#     print("Eligible for bike ralley:")
+# else:
+#     print(" not Eligible for bike ralley:")
+
+# Shopping mall
+shirt=int(input("Enter shirt price:"))
+pant=int(input("Enter pant price:"))
+if shirt>1000 and pant>2000:
+    discount=(shirt+pant)*0.2
+    final_amount=(shirt+pant)-discount
+    print("Discount applied:",discount)
+    print("Final amount to pay:",final_amount)
 else:
-    print(" not Eligible for bike ralley:")
+    print("No discount applied")
+    print("Total amount:",shirt+pant)
