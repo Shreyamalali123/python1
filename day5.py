@@ -1,3 +1,4 @@
+# if-else condition:
 # current_users = int(input("Enter the number of current users:"))
 # new_users = 50
 # minutes = 2
