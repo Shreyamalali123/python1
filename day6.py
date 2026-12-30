@@ -24,12 +24,25 @@
 # print("Electricity bill amount:",bill)
 
 # TRIANGLE TYPE PROGRAM
-a = int(input("enter first angle:"))
-b = int(input("enter second angle:"))
-c = int(input("enter third angle:"))
-if a==b and b==c and c==a:
-    print("Equilateral triangle")
-elif a==b or b==c or c==a:
-    print("Isosceles triangle")
+# a = int(input("enter first angle:"))
+# b = int(input("enter second angle:"))
+# c = int(input("enter third angle:"))
+# if a==b and b==c and c==a:
+#     print("Equilateral triangle")
+# elif a==b or b==c or c==a:
+#     print("Isosceles triangle")
+# else:
+#     print("Scalene triangle")
+
+# NESTED IF ELSE CONDITION
+# ATM WITHDRAWAL PROGRAM
+pin =1234
+amount=7000
+balance=5000
+if pin==1234:
+    if amount<=balance:
+        print("collect your cash")
+    else:
+        print("insufficient balance")
 else:
-    print("Scalene triangle")
+    print("Wrong pin")
